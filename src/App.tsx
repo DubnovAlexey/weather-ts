@@ -5,7 +5,7 @@ import Data from "./components/Data.tsx";
 function App() {
   return (
     <div className={'wrapper'}>
-      <div className={'main'}>
+      <main className={'main'}>
         <div className={'container'}>
           <div className={'row'}>
             <div className={'col-sm-5 info'}>
@@ -23,7 +23,7 @@ function App() {
           target={'_blank'}
           rel={'noopener noreferrer'}
         >Source code on GitHub</a>
-      </div>
+      </main>
     </div>
   )
 }
